@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component LANGUAGE_LEVEL="JDK_23" inheritJdk="true">
+	<output-test url="file://$MODULE_DIR$/target/test-classes"/>
+	<contentEntry url="file://$MODULE_DIR$">
+		<testFolder url="file://$MODULE_DIR$/src/test/java"/>
+		<testFolder url="file://$MODULE_DIR$/src/test/resources"/>
+		<excludeFolder url="file://$MODULE_DIR$/target"/>
+	</contentEntry>
+	<levels>
+		<level name="Maven: org.openjfx:javafx-controls:24.0.1" value="project"/>
+		<level name="Maven: org.openjfx:javafx-controls:win:24.0.1" value="project"/>
+		<level name="Maven: org.openjfx:javafx-graphics:24.0.1" value="project"/>
+		<level name="Maven: org.openjfx:javafx-graphics:win:24.0.1" value="project"/>
+		<level name="Maven: org.openjfx:javafx-base:24.0.1" value="project"/>
+		<level name="Maven: org.openjfx:javafx-base:win:24.0.1" value="project"/>
+	</levels>
+</component>

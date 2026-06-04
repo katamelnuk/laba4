@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="Maven: org.openjfx:javafx-graphics:win:24.0.1">
+    <archive path="C:/Users/пк/.m2/repository/org/openjfx/javafx-graphics/24.0.1/javafx-graphics-24.0.1-win.jar" />
+  </library>
+  <library name="Maven: org.openjfx:javafx-controls:win:24.0.1">
+    <archive path="C:/Users/пк/.m2/repository/org/openjfx/javafx-controls/24.0.1/javafx-controls-24.0.1-win.jar" />
+  </library>
+  <library name="Maven: org.openjfx:javafx-graphics:24.0.1">
+    <archive path="C:/Users/пк/.m2/repository/org/openjfx/javafx-graphics/24.0.1/javafx-graphics-24.0.1.jar" />
+  </library>
+  <library name="javafx-swt">
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx-swt.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.base.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.controls.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.fxml.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.graphics.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.media.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.swing.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.web.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/jdk.jsobject.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/jfx.incubator.input.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/jfx.incubator.richtext.jar" />
+  </library>
+  <library name="Maven: org.openjfx:javafx-base:24.0.1">
+    <archive path="C:/Users/пк/.m2/repository/org/openjfx/javafx-base/24.0.1/javafx-base-24.0.1.jar" />
+  </library>
+  <library name="Maven: org.openjfx:javafx-controls:24.0.1">
+    <archive path="C:/Users/пк/.m2/repository/org/openjfx/javafx-controls/24.0.1/javafx-controls-24.0.1.jar" />
+  </library>
+  <library name="Maven: org.openjfx:javafx-base:win:24.0.1">
+    <archive path="C:/Users/пк/.m2/repository/org/openjfx/javafx-base/24.0.1/javafx-base-24.0.1-win.jar" />
+  </library>
+  <library name="javafx-swt">
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx-swt.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.base.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.controls.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.fxml.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.graphics.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.media.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.swing.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/javafx.web.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/jdk.jsobject.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/jfx.incubator.input.jar" />
+    <archive path="C:/Program Files/javafx-sdk-24.0.1/lib/jfx.incubator.richtext.jar" />
+  </library>
+</eclipse-userlibraries>
+
